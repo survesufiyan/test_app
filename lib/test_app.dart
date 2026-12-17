@@ -54,7 +54,7 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
-    Future.delayed(const Duration(seconds: 2), () {
+    Future.delayed(const Duration(seconds: 3), () {
       if (!mounted) return;
       Navigator.pushReplacement(
         context,
@@ -88,8 +88,7 @@ class _SplashScreenState extends State<SplashScreen> {
 class _SplashContent extends StatelessWidget {
   const _SplashContent();
 
-  static const String _logoAsset =
-      'packages/test_app/assets/images/dabur_logo.png';
+  static const String _logoAsset = 'assets/images/Dabur_Logo.png';
 
   @override
   Widget build(BuildContext context) {
@@ -179,8 +178,7 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  static const String _logoAsset =
-      'packages/test_app/assets/images/dabur_logo.png';
+  static const String _logoAsset = 'assets/images/Dabur_Logo.png';
 
   final _formKey = GlobalKey<FormState>();
 
@@ -480,7 +478,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
                 const SizedBox(height: 12),
                 DropdownButtonFormField<String>(
-                  value: _sex,
+                  initialValue: _sex,
                   decoration: const InputDecoration(labelText: 'Sex'),
                   items: const ['Male', 'Female', 'Other']
                       .map((e) => DropdownMenuItem(value: e, child: Text(e)))
@@ -508,7 +506,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                 ),
                 DropdownButtonFormField<String>(
-                  value: _skinType,
+                  initialValue: _skinType,
                   decoration: const InputDecoration(labelText: 'Skin Type'),
                   items:
                       const [
